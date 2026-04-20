@@ -1,6 +1,6 @@
 # Personal Expense Tracker
 
-#### Video Demo: <PASTE YOUR VIDEO LINK HERE>
+#### Video Demo: <https://youtu.be/pxA6BhQi0SM>
 
 #### Description:
 
